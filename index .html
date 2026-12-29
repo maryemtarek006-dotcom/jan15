@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>إلى أحمد طارق | 15 يناير</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        /* === Base Aesthetic & Theme Variables === */
+        :root {
+            --linen-light: #b69f7f;
+            --linen-mid: #967e5f;
+            --linen-shadow: #67543c;
+            --cardstock-dark: #1f2328;
+            --cardstock-mid: #282d33;
+            --cardstock-light: #333941;
+            --flap-cream: #e4e6e8;
+            --flap-shade: #cfd3d7;
+            --paper-cream: #eadfc9;
+            --paper-edge: #d8c8ad;
+            --ink-color: #241f1c;
+            --vintage-orange: #ff6b4a;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            min-height: 100dvh;
+            /* Warm sunlit beige linen fabric with natural diagonal folds */
+            background-color: var(--linen-mid);
+            background-image:
+                radial-gradient(ellipse at 22% 16%, rgba(255, 236, 198, 0.42) 0%, rgba(255, 224, 172, 0.14) 36%, transparent 65%),
+                radial-gradient(ellipse at 86% 88%, rgba(44, 33, 21, 0.56) 0%, transparent 64%),
+                linear-gradient(126deg,
+                    rgba(58, 44, 28, 0.34) 0%,
+                    rgba(182, 159, 127, 0.12) 18%,
+                    rgba(72, 56, 36, 0.25) 31%,
+                    rgba(196, 173, 140, 0.18) 46%,
+                    rgba(82, 64, 42, 0.22) 63%,
+                    rgba(176, 153, 121, 0.14) 79%,
+                    rgba(52, 39, 25, 0.38) 100%
+                ),
+                repeating-linear-gradient(0deg, rgba(255, 248, 235, 0.035) 0px, rgba(255, 248, 235, 0.035) 1px, transparent 1px, transparent 3px),
+                repeating-linear-gradient(90deg, rgba(45, 34, 20, 0.045) 0px, rgba(45, 34, 20, 0.045) 1px, transparent 1px, transparent 3px),
+                linear-gradient(150deg, #ab9373 0%, #8e7657 52%, #6d583e 100%);
+            color: var(--paper-cream);
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Subtle Vintage Film Grain Overlay */
+        .film-grain {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 40;
+            opacity: 0.055;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+
+        /* Soft Natural Sunlight Rays */
+        .sun-rays {
+            position: fixed;
+            top: -18%;
+            left: -18%;
+            width: 136%;
+            height: 136%;
+            pointer-events: none;
+            z-index: 1;
+            background: linear-gradient(
+                122deg,
+                rgba(255, 238, 204, 0.14) 0%,
+                rgba(255, 226, 178, 0.05) 24%,
+                transparent 42%,
+                rgba(255, 238, 204, 0.07) 58%,
+                transparent 78%
+            );
+            animation: rayDrift 16s ease-in-out infinite alternate;
+        }
+
+        @keyframes rayDrift {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 0.72; }
+            100% { transform: translate(2.5%, 1.5%) rotate(1.2deg); opacity: 1; }
+        }
+
+        /* Floating Dust Motes Canvas */
+        #breeze-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        /* Vintage Film Date Stamp */
+        .date-stamp {
+            font-family: 'VT323', monospace;
+            color: var(--vintage-orange);
+            text-shadow: 0 0 8px rgba(255, 107, 74, 0.7), 0 0 2px rgba(255, 170, 130, 0.9);
+            letter-spacing: 2px;
+            opacity: 0.9;
+            user-select: none;
+        }
+
+        /* === Typography === */
+        .font-handwriting {
+            font-family: 'Amiri', serif;
+        }
+        .font-ruqaa {
+            font-family: 'Aref Ruqaa', serif;
+        }
+
+        /* === Handmade Bi-Fold Matte Charcoal Scrapbook Envelope === */
+        .envelope-wrapper {
+            position: relative;
+            filter: drop-shadow(0 28px 38px rgba(28, 20, 12, 0.55))
+                    drop-shadow(0 8px 16px rgba(28, 20, 12, 0.42));
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* Rounded Off-White Top Flap */
+        .envelope-arch-flap {
+            position: relative;
+            width: 82%;
+            height: 76px;
+            margin: 0 auto -1px auto;
+            background:
+                radial-gradient(ellipse at 35% 30%, rgba(255, 255, 255, 0.55), transparent 70%),
+                linear-gradient(175deg, #eceeef 0%, var(--flap-cream) 55%, var(--flap-shade) 100%);
+            border-radius: 50% 50% 0 0 / 92% 92% 0 0;
+            box-shadow:
+                inset 0 2px 4px rgba(255, 255, 255, 0.75),
+                inset 0 -8px 14px rgba(0, 0, 0, 0.12),
+                0 -2px 8px rgba(0, 0, 0, 0.15);
+            transform-origin: bottom center;
+            transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+            z-index: 4;
+        }
+
+        .envelope-arch-flap::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            opacity: 0.12;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+            pointer-events: none;
+        }
+
+        .envelope-arch-flap::after {
+            content: '';
+            position: absolute;
+            left: 2%;
+            right: 2%;
+            bottom: 0;
+            height: 6px;
+            background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.18));
+            pointer-events: none;
+        }
+
+        .envelope-card {
+            background:
+                radial-gradient(ellipse at 20% 18%, rgba(255, 236, 200, 0.06) 0%, transparent 55%),
+                linear-gradient(155deg, var(--cardstock-light) 0%, var(--cardstock-mid) 44%, var(--cardstock-dark) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.08),
+                inset 0 0 38px rgba(0, 0, 0, 0.32);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .envelope-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.09;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)'/%3E%3C/svg%3E");
+            z-index: 1;
+        }
+
+        /* Center Bi-Fold Horizontal Crease */
+        .card-fold-crease {
+            position: relative;
+            height: 2px;
+            width: 100%;
+            background: linear-gradient(90deg, rgba(0,0,0,0.35), rgba(0,0,0,0.58) 50%, rgba(0,0,0,0.35));
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 -1px 4px rgba(0, 0, 0, 0.38);
+            z-index: 3;
+        }
+
+        /* === Torn-Edge Cream Handmade Paper === */
+        .torn-paper-wrap {
+            position: relative;
+            z-index: 3;
+            filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.48))
+                    drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
+            transition: transform 0.7s ease;
+        }
+
+        .torn-paper {
+            background-color: var(--paper-cream);
+            background-image:
+                radial-gradient(circle at 25% 18%, rgba(255, 252, 244, 0.65), transparent 55%),
+                radial-gradient(circle at 82% 84%, rgba(168, 146, 114, 0.16), transparent 60%),
+                linear-gradient(165deg, rgba(255, 250, 240, 0.35) 0%, rgba(178, 154, 120, 0.16) 100%);
+            color: var(--ink-color);
+            position: relative;
+            clip-path: polygon(
+                0.4% 1.4%, 2.8% 0.5%, 5.2% 1.3%, 8.5% 0.3%, 11.4% 1.1%, 15.1% 0.4%, 18.6% 1.2%, 22.3% 0.2%, 26.8% 1.0%, 31.1% 0.4%,
+                35.4% 1.2%, 39.8% 0.3%, 44.2% 1.1%, 48.7% 0.2%, 53.3% 1.0%, 57.9% 0.4%, 62.6% 1.2%, 67.4% 0.3%, 72.1% 1.1%, 76.8% 0.3%,
+                81.5% 1.0%, 86.2% 0.4%, 90.8% 1.2%, 95.1% 0.3%, 98.4% 1.1%, 99.6% 0.6%,
+                99.1% 5%, 99.8% 11%, 99.0% 17%, 99.7% 23%, 99.2% 30%, 99.8% 37%, 99.1% 44%, 99.7% 52%, 99.0% 59%, 99.8% 67%,
+                99.1% 75%, 99.7% 83%, 99.2% 90%, 99.6% 96%, 99.2% 99.1%,
+                96.4% 98.7%, 92.8% 99.6%, 88.5% 98.8%, 84.1% 99.5%, 79.4% 98.7%, 74.8% 99.6%, 70.1% 98.9%, 65.3% 99.7%, 60.5% 98.8%,
+                55.8% 99.6%, 51.0% 98.7%, 46.2% 99.5%, 41.4% 98.8%, 36.7% 99.6%, 32.0% 98.9%, 27.3% 99.7%, 22.6% 98.8%, 18.0% 99.5%,
+                13.4% 98.7%, 8.9% 99.6%, 4.6% 98.8%, 1.2% 99.4%,
+                0.3% 95%, 0.9% 88%, 0.2% 81%, 0.8% 73%, 0.1% 65%, 0.9% 57%, 0.2% 49%, 0.8% 41%, 0.2% 33%, 0.9% 25%, 0.2% 17%, 0.8% 9%
+            );
+        }
+
+        .torn-paper::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.16;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='pf'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23pf)'/%3E%3C/svg%3E");
+        }
+
+        .torn-paper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            box-shadow: inset 0 0 24px rgba(145, 118, 82, 0.28);
+        }
+
+        /* Translucent Textured Tape holding the Baby's Breath stems */
+        .washi-tape {
+            position: absolute;
+            bottom: 18px;
+            left: 50%;
+            width: 66px;
+            height: 22px;
+            transform: translateX(-50%) rotate(-13deg);
+            background: linear-gradient(135deg,
+                rgba(246, 244, 238, 0.34) 0%,
+                rgba(232, 229, 220, 0.22) 50%,
+                rgba(255, 255, 255, 0.32) 100%
+            );
+            -webkit-backdrop-filter: blur(1.5px);
+            backdrop-filter: blur(1.5px);
+            box-shadow:
+                0 2px 5px rgba(0, 0, 0, 0.32),
+                inset 0 1px 0 rgba(255, 255, 255, 0.35),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.12);
+            border-left: 1.5px dotted rgba(255, 255, 255, 0.42);
+            border-right: 1.5px dotted rgba(255, 255, 255, 0.42);
+            z-index: 6;
+            pointer-events: none;
+        }
+
+        /* Countdown Cards */
+        .countdown-box {
+            background: rgba(234, 223, 201, 0.06);
+            border: 1px solid rgba(234, 223, 201, 0.16);
+            -webkit-backdrop-filter: blur(4px);
+            backdrop-filter: blur(4px);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 6px 16px rgba(0, 0, 0, 0.34);
+        }
+
+        /* Envelope Open / Reveal Animation */
+        .state-fade-in {
+            animation: letterUnfold 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes letterUnfold {
+            0% {
+                opacity: 0;
+                transform: translateY(18px) scale(0.985);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .flap-opening {
+            animation: flapSettle 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes flapSettle {
+            0% { transform: rotateX(48deg); opacity: 0.7; }
+            100% { transform: rotateX(0deg); opacity: 1; }
+        }
+
+        /* Bouquet Canvas Container */
+        .bouquet-stage {
+            position: relative;
+            width: 245px;
+            height: 215px;
+            flex-shrink: 0;
+            z-index: 4;
+        }
+
+        @media (min-width: 640px) {
+            .bouquet-stage {
+                width: 268px;
+                height: 230px;
+            }
+        }
+
+        .bouquet-canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+            pointer-events: none;
+        }
+
+        /* =========================================================
+         * OREO — REALISTIC ARTICULATED TUXEDO CAT STAGE
+         * ========================================================= */
+        #oreo-stage {
+            position: fixed;
+            bottom: max(10px, env(safe-area-inset-bottom));
+            left: 20px;
+            z-index: 55;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+            will-change: left;
+        }
+
+        .oreo-canvas-wrap {
+            position: relative;
+            width: 150px;
+            height: 112px;
+            filter: drop-shadow(0 8px 10px rgba(24, 16, 8, 0.45));
+        }
+
+        #oreo-canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        /* Speech Bubble */
+        .oreo-bubble {
+            position: relative;
+            background: var(--paper-cream);
+            color: var(--ink-color);
+            font-family: 'Cairo', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 7px 14px;
+            border-radius: 16px;
+            margin-bottom: -4px;
+            box-shadow: 0 8px 20px rgba(24, 16, 8, 0.38);
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateY(8px) scale(0.92);
+            pointer-events: none;
+            transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            border: 1px solid rgba(36, 31, 28, 0.16);
+        }
+        .oreo-bubble.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .oreo-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            margin-left: -5.5px;
+            transform: rotate(45deg);
+            width: 11px;
+            height: 11px;
+            background: var(--paper-cream);
+            border-right: 1px solid rgba(36, 31, 28, 0.16);
+            border-bottom: 1px solid rgba(36, 31, 28, 0.16);
+        }
+
+        .paw-print {
+            position: fixed;
+            pointer-events: none;
+            z-index: 3;
+            width: 14px;
+            height: 14px;
+            opacity: 0.28;
+            animation: pawFade 3.4s ease-out forwards;
+        }
+        @keyframes pawFade {
+            0% { opacity: 0.3; transform: scale(0.85); }
+            100% { opacity: 0; transform: scale(1.05) translateY(-3px); }
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center px-3 py-7 pb-36 sm:py-12 sm:pb-40">
+
+    <!-- Ambient Layers -->
+    <div class="sun-rays"></div>
+    <canvas id="breeze-canvas"></canvas>
+    <div class="film-grain"></div>
+
+    <!-- Vintage Film Date Stamp -->
+    <div class="fixed top-4 left-4 z-30 date-stamp text-lg sm:text-xl tracking-widest">
+        01 15 '27
+    </div>
+
+    <!-- Main Container -->
+    <main class="relative z-10 w-full max-w-xl mx-auto">
+
+        <!-- ================= COUNTDOWN STATE (LOCKED UNTIL JAN 15, 2027 00:00 CAIRO) ================= -->
+        <section id="countdown-view" class="state-fade-in">
+            <div class="envelope-wrapper">
+                <!-- Rounded Off-White Envelope Top Flap -->
+                <div class="envelope-arch-flap"></div>
+
+                <!-- Matte Dark Charcoal Bi-Fold Cardstock -->
+                <div class="envelope-card rounded-2xl">
+                    <!-- Upper Fold: Header + Torn Note + Countdown -->
+                    <div class="relative z-[3] pt-6 pb-6 px-4 sm:px-8">
+                        <!-- Header -->
+                        <div class="text-center mb-4">
+                            <span class="inline-block text-xs tracking-widest text-[#e5dccb]/85 mb-1">
+                                إلى أحمد طارق
+                            </span>
+                            <h1 class="font-ruqaa text-3xl sm:text-4xl text-[#f4ede0] drop-shadow">
+                                عدّاد لعيد ميلادك
+                            </h1>
+                        </div>
+
+                        <!-- Requested Note Above Countdown -->
+                        <div class="torn-paper-wrap mb-6">
+                            <div class="torn-paper px-6 py-6 sm:px-8 sm:py-7 text-center">
+                                <p class="font-handwriting text-lg sm:text-xl leading-relaxed font-semibold text-[#241f1c]">
+                                    معلش اننا مش بنتكلم بس انت تستاهل كل خير استنى رسالتي ليك لعيد ميلادك و كل سنة و انت طيب
+                                </p>
+                                <p class="text-xs sm:text-sm mt-3 text-[#574c43] leading-relaxed">
+                                    (متتخضش بس انا هبقى في امتحانات ورا بعض يوم عيد ميلادك ف حبيت افكر لك في دي🤍)
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Countdown Grid -->
+                        <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center" dir="ltr">
+                            <div class="countdown-box rounded-xl py-3 px-1">
+                                <div id="cd-days" class="font-ruqaa text-2xl sm:text-4xl text-[#f4ede0]">00</div>
+                                <div class="text-[11px] sm:text-xs text-[#d6cab7] mt-1">يوم</div>
+                            </div>
+                            <div class="countdown-box rounded-xl py-3 px-1">
+                                <div id="cd-hours" class="font-ruqaa text-2xl sm:text-4xl text-[#f4ede0]">00</div>
+                                <div class="text-[11px] sm:text-xs text-[#d6cab7] mt-1">ساعة</div>
+                            </div>
+                            <div class="countdown-box rounded-xl py-3 px-1">
+                                <div id="cd-minutes" class="font-ruqaa text-2xl sm:text-4xl text-[#f4ede0]">00</div>
+                                <div class="text-[11px] sm:text-xs text-[#d6cab7] mt-1">دقيقة</div>
+                            </div>
+                            <div class="countdown-box rounded-xl py-3 px-1">
+                                <div id="cd-seconds" class="font-ruqaa text-2xl sm:text-4xl text-[#f4ede0]">00</div>
+                                <div class="text-[11px] sm:text-xs text-[#d6cab7] mt-1">ثانية</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Physical Center Bi-Fold Crease -->
+                    <div class="card-fold-crease"></div>
+
+                    <!-- Lower Fold: Taped Baby's Breath Bouquet + Unlock Time Note -->
+                    <div class="relative z-[3] px-4 sm:px-8 pt-3 pb-4 flex flex-col sm:flex-row items-center sm:items-end justify-between gap-2">
+                        <div class="text-xs text-[#d4c8b5]/80 font-light leading-relaxed text-center sm:text-right pb-1 sm:pb-4 max-w-[230px]">
+                            بتفتح تلقائي يوم 15 يناير، الساعة 12:00 ص بتوقيت القاهرة
+                        </div>
+
+                        <!-- Botanical Baby's Breath Bouquet -->
+                        <div class="bouquet-stage -mt-2 sm:-mt-3">
+                            <canvas id="flower-canvas-cd" class="bouquet-canvas"></canvas>
+                            <div class="washi-tape"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= UNLOCKED BIRTHDAY LETTER STATE ================= -->
+        <section id="letter-view" class="hidden state-fade-in">
+            <div class="envelope-wrapper">
+                <!-- Rounded Off-White Envelope Top Flap -->
+                <div id="letter-flap" class="envelope-arch-flap"></div>
+
+                <!-- Matte Dark Charcoal Bi-Fold Cardstock -->
+                <div class="envelope-card rounded-2xl">
+                    <!-- Upper Fold: Torn-Edge Cream Letter Paper (Mounted only upon unlock) -->
+                    <div class="relative z-[3] pt-5 pb-6 px-3.5 sm:px-7">
+                        <div class="torn-paper-wrap">
+                            <article class="torn-paper px-6 py-7 sm:px-9 sm:py-9">
+                                <div class="flex items-center justify-between border-b border-[#241f1c]/15 pb-3 mb-5">
+                                    <h2 class="font-ruqaa text-2xl sm:text-3xl text-[#241f1c]">
+                                        كل سنة وأنت طيب
+                                    </h2>
+                                    <span class="text-xs text-[#6a5d51]">15 / 1</span>
+                                </div>
+
+                                <div id="letter-body" class="font-handwriting text-[18px] sm:text-[20px] leading-[1.95] text-[#241f1c] space-y-5 whitespace-pre-line"></div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Physical Center Bi-Fold Crease -->
+                    <div class="card-fold-crease"></div>
+
+                    <!-- Lower Fold: Taped Baby's Breath Bouquet + Quiet Sign-off -->
+                    <div class="relative z-[3] px-4 sm:px-8 pt-3 pb-4 flex flex-col sm:flex-row items-center sm:items-end justify-between gap-2">
+                        <div class="text-xs text-[#d6cab7]/80 font-light pb-1 sm:pb-5 text-center sm:text-right">
+                            مع كل الدعوات بالخير 🤍
+                        </div>
+
+                        <!-- Botanical Baby's Breath Bouquet -->
+                        <div class="bouquet-stage -mt-2 sm:-mt-3">
+                            <canvas id="flower-canvas-letter" class="bouquet-canvas"></canvas>
+                            <div class="washi-tape"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= OREO — LIFELIKE ARTICULATED TUXEDO CAT ================= -->
+    <div id="oreo-stage" title="اضغط على أوريو!">
+        <div id="oreo-bubble" class="oreo-bubble">وحشتني يا حمودي ❤️</div>
+        <div class="oreo-canvas-wrap">
+            <canvas id="oreo-canvas"></canvas>
+        </div>
+    </div>
+
+    <script>
+        /* =========================================================
+         * 1. LOCKED COUNTDOWN TO JANUARY 15, 2027 00:00:00 AFRICA/CAIRO (UTC+2)
+         * ========================================================= */
+        const TARGET_DATE = new Date('2027-01-15T00:00:00+02:00').getTime();
+
+        const countdownView = document.getElementById('countdown-view');
+        const letterView = document.getElementById('letter-view');
+        const letterFlap = document.getElementById('letter-flap');
+        const letterBody = document.getElementById('letter-body');
+
+        const elDays = document.getElementById('cd-days');
+        const elHours = document.getElementById('cd-hours');
+        const elMinutes = document.getElementById('cd-minutes');
+        const elSeconds = document.getElementById('cd-seconds');
+
+        const LETTER_PARAGRAPHS = [
+            'اهلين يا احمد\nحبيت اعملك الرسالة دي و كدا كدا انا مختفية عن حياتك\nاتمنى تكون بخير في حياتك و مرتاح\nعايزة اقولك كل سنة و انت طيب مش عايزة اقلب عليك المواجع ولا اضايقك والله بس نيتي صافية و دخلت اقولك كل سنة و انت طيب بشكل مميز\nاتمنى عمو و طنط يكونو كويسين و زيزو و عبدو كويسين بردو❤️',
+            'متزعلش مني و حبيت اقولك انك فعلا احسن شخص بجد في الدنيا و طموح بجد اتمنى تكون سامحتني و تكون متوفق في حياتك دايما ❤️❤️ اسفة على كل حاجة و كنت اتمنى تكون نهاية علاقتنا افضل من كدا بس حصل خير ربنا يكتب لكل واحد فينا الخير يا رب❤️',
+            'و انا مش هعرف ابعتلك يومها لأني في امتحانات ورا بعض ايام عيد ميلادك بس اتمنى ليك سنة سعيدة يا رب و تكون الهدية عجبتك❤️❤️ و اوريو بيسلم عليك كتير اوي🥰 و ان شاء الله تروح عمرة السنة دي و السنين اللي بعدها و تطلع طنط و عمو ان شاء الله ❤️'
+        ];
+
+        let hasUnlocked = false;
+        let countdownInterval = null;
+
+        function pad(n) {
+            return String(n).padStart(2, '0');
+        }
+
+        function unlockAndOpenLetter() {
+            if (hasUnlocked || Date.now() < TARGET_DATE) return;
+            hasUnlocked = true;
+
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+
+            // Mount exact Arabic message paragraphs only upon reaching target date
+            letterBody.textContent = '';
+            for (const text of LETTER_PARAGRAPHS) {
+                const p = document.createElement('p');
+                p.textContent = text;
+                letterBody.appendChild(p);
+            }
+
+            countdownView.classList.add('hidden');
+            letterView.classList.remove('hidden');
+            letterFlap.classList.remove('flap-opening');
+            void letterFlap.offsetWidth;
+            letterFlap.classList.add('flap-opening');
+
+            resizeFlowerCanvases();
+            showOreoMessage('كل سنة وانت طيب يا حمودي!');
+            reactOreoHappy();
+        }
+
+        function updateCountdown() {
+            if (hasUnlocked) return;
+
+            const diff = TARGET_DATE - Date.now();
+            if (diff <= 0) {
+                elDays.textContent = '00';
+                elHours.textContent = '00';
+                elMinutes.textContent = '00';
+                elSeconds.textContent = '00';
+                unlockAndOpenLetter();
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((diff / (1000 * 60)) % 60);
+            const seconds = Math.floor((diff / 1000) % 60);
+
+            elDays.textContent = pad(days);
+            elHours.textContent = pad(hours);
+            elMinutes.textContent = pad(minutes);
+            elSeconds.textContent = pad(seconds);
+        }
+
+        // Re-check immediately when phone/tab wakes up from sleep
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) updateCountdown();
+        });
+        window.addEventListener('focus', updateCountdown);
+
+        /* =========================================================
+         * 2. AMBIENT SUNLIT DUST MOTES CANVAS
+         * ========================================================= */
+        const breezeCanvas = document.getElementById('breeze-canvas');
+        const breezeCtx = breezeCanvas.getContext('2d');
+        let bWidth = 0, bHeight = 0;
+        const motes = [];
+
+        function resizeBreezeCanvas() {
+            bWidth = breezeCanvas.width = window.innerWidth;
+            bHeight = breezeCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeBreezeCanvas);
+        resizeBreezeCanvas();
+
+        for (let i = 0; i < 28; i++) {
+            motes.push({
+                x: Math.random() * bWidth,
+                y: Math.random() * bHeight,
+                r: Math.random() * 1.4 + 0.4,
+                vx: Math.random() * 0.22 + 0.05,
+                vy: Math.random() * 0.14 + 0.03,
+                alpha: Math.random() * 0.28 + 0.08,
+                phase: Math.random() * Math.PI * 2
+            });
+        }
+
+        function updateBreezeMotes(dt) {
+            breezeCtx.clearRect(0, 0, bWidth, bHeight);
+            for (const m of motes) {
+                m.phase += dt * 0.9;
+                m.x += (m.vx + Math.sin(m.phase) * 0.1) * dt * 32;
+                m.y += (m.vy + Math.cos(m.phase * 0.7) * 0.06) * dt * 32;
+                if (m.x > bWidth + 10) m.x = -10;
+                if (m.y > bHeight + 10) m.y = -10;
+
+                breezeCtx.fillStyle = `rgba(255, 236, 198, ${m.alpha})`;
+                breezeCtx.beginPath();
+                breezeCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                breezeCtx.fill();
+            }
+        }
+
+        /* =========================================================
+         * 3. REALISTIC BOTANICAL BABY'S BREATH (GYPSOPHILA) SYSTEM
+         * ========================================================= */
+        const flowerCanvases = [
+            document.getElementById('flower-canvas-cd'),
+            document.getElementById('flower-canvas-letter')
+        ];
+
+        const floretSprites = [];
+        const SPRITE_SIZE = 44;
+
+        function buildFloretSprites() {
+            const specs = [
+                { type: 'front', petals: 5, size: 7.4, rot: 0.1, tint: '#ffffff' },
+                { type: 'front', petals: 5, size: 6.4, rot: 0.7, tint: '#faf7ef' },
+                { type: 'front', petals: 5, size: 5.5, rot: 1.4, tint: '#f7f4ec' },
+                { type: 'side',  petals: 4, size: 6.2, rot: -0.35, tint: '#fbf9f2' },
+                { type: 'side',  petals: 4, size: 5.4, rot: 0.35, tint: '#f4f1e8' },
+                { type: 'bud',   petals: 0, size: 3.4, rot: 0, tint: '#eef0e4' }
+            ];
+
+            for (const sp of specs) {
+                const c = document.createElement('canvas');
+                c.width = SPRITE_SIZE * 2;
+                c.height = SPRITE_SIZE * 2;
+                const g = c.getContext('2d');
+                g.scale(2, 2);
+                const cx = SPRITE_SIZE / 2;
+                const cy = SPRITE_SIZE / 2;
+
+                if (sp.type === 'bud') {
+                    g.fillStyle = '#6c7c4a';
+                    g.beginPath();
+                    g.moveTo(cx - 2.6, cy + 0.5);
+                    g.quadraticCurveTo(cx, cy + 5.2, cx + 2.6, cy + 0.5);
+                    g.closePath();
+                    g.fill();
+
+                    const grad = g.createRadialGradient(cx - 0.8, cy - 1.2, 0.4, cx, cy - 0.5, sp.size);
+                    grad.addColorStop(0, '#ffffff');
+                    grad.addColorStop(0.65, '#ecece0');
+                    grad.addColorStop(1, '#c9d1b4');
+                    g.fillStyle = grad;
+                    g.beginPath();
+                    g.ellipse(cx, cy - 0.8, sp.size * 0.78, sp.size * 0.92, 0, 0, Math.PI * 2);
+                    g.fill();
+                } else if (sp.type === 'side') {
+                    g.save();
+                    g.translate(cx, cy);
+                    g.rotate(sp.rot);
+
+                    g.fillStyle = '#6d7d4b';
+                    g.beginPath();
+                    g.moveTo(-2.8, 1.5);
+                    g.quadraticCurveTo(0, 6.8, 2.8, 1.5);
+                    g.lineTo(1.8, -0.5);
+                    g.lineTo(-1.8, -0.5);
+                    g.closePath();
+                    g.fill();
+
+                    g.strokeStyle = '#b4c293';
+                    g.lineWidth = 0.6;
+                    g.beginPath();
+                    g.moveTo(-1, 1); g.lineTo(0, 4.8);
+                    g.moveTo(1, 1); g.lineTo(0, 4.8);
+                    g.stroke();
+
+                    for (let i = 0; i < sp.petals; i++) {
+                        const a = -Math.PI * 0.85 + (i / (sp.petals - 1)) * Math.PI * 0.7;
+                        const px = Math.cos(a) * (sp.size * 0.52);
+                        const py = Math.sin(a) * (sp.size * 0.56) - 1.0;
+
+                        const pg = g.createRadialGradient(px - 0.5, py - 0.5, 0.3, px, py, sp.size * 0.58);
+                        pg.addColorStop(0, '#ffffff');
+                        pg.addColorStop(0.75, sp.tint);
+                        pg.addColorStop(1, '#dcd7ca');
+
+                        g.fillStyle = pg;
+                        g.beginPath();
+                        g.ellipse(px, py, sp.size * 0.38, sp.size * 0.52, a + Math.PI / 2, 0, Math.PI * 2);
+                        g.fill();
+                    }
+
+                    g.fillStyle = '#b9b472';
+                    g.beginPath();
+                    g.arc(0, -1.6, 1.1, 0, Math.PI * 2);
+                    g.fill();
+                    g.restore();
+                } else {
+                    g.save();
+                    g.translate(cx, cy);
+                    g.rotate(sp.rot);
+
+                    g.fillStyle = '#6c7c4a';
+                    for (let i = 0; i < 5; i++) {
+                        const sa = (i / 5) * Math.PI * 2 + 0.31;
+                        g.beginPath();
+                        g.ellipse(Math.cos(sa) * 2.5, Math.sin(sa) * 2.5, 1.6, 0.85, sa, 0, Math.PI * 2);
+                        g.fill();
+                    }
+
+                    for (let i = 0; i < 5; i++) {
+                        const pa = (i / 5) * Math.PI * 2;
+                        g.save();
+                        g.rotate(pa);
+
+                        const pg = g.createLinearGradient(0, 0, 0, -sp.size);
+                        pg.addColorStop(0, '#dcd8cc');
+                        pg.addColorStop(0.35, sp.tint);
+                        pg.addColorStop(1, '#ffffff');
+
+                        g.fillStyle = pg;
+                        g.beginPath();
+                        g.moveTo(0, -0.6);
+                        g.bezierCurveTo(-sp.size * 0.44, -sp.size * 0.35, -sp.size * 0.48, -sp.size * 0.92, -sp.size * 0.12, -sp.size * 0.98);
+                        g.lineTo(0, -sp.size * 0.88);
+                        g.lineTo(sp.size * 0.12, -sp.size * 0.98);
+                        g.bezierCurveTo(sp.size * 0.48, -sp.size * 0.92, sp.size * 0.44, -sp.size * 0.35, 0, -0.6);
+                        g.fill();
+
+                        g.strokeStyle = 'rgba(210, 206, 195, 0.55)';
+                        g.lineWidth = 0.45;
+                        g.stroke();
+                        g.restore();
+                    }
+
+                    const cg = g.createRadialGradient(0, 0, 0.2, 0, 0, 2.3);
+                    cg.addColorStop(0, '#8d9658');
+                    cg.addColorStop(0.55, '#c9c585');
+                    cg.addColorStop(1, 'rgba(235, 232, 210, 0)');
+                    g.fillStyle = cg;
+                    g.beginPath();
+                    g.arc(0, 0, 2.3, 0, Math.PI * 2);
+                    g.fill();
+
+                    g.fillStyle = '#fff9d6';
+                    for (let j = 0; j < 4; j++) {
+                        const aa = (j / 4) * Math.PI * 2 + 0.4;
+                        g.beginPath();
+                        g.arc(Math.cos(aa) * 1.1, Math.sin(aa) * 1.1, 0.38, 0, Math.PI * 2);
+                        g.fill();
+                    }
+
+                    g.restore();
+                }
+
+                floretSprites.push(c);
+            }
+        }
+        buildFloretSprites();
+
+        const BOUQUET_W = 268;
+        const BOUQUET_H = 230;
+        const BUNDLE_X = 136;
+        const BUNDLE_Y = 204;
+
+        function seededRand(seed) {
+            let s = seed % 2147483647;
+            if (s <= 0) s += 2147483646;
+            return () => {
+                s = (s * 16807) % 2147483647;
+                return (s - 1) / 2147483646;
+            };
+        }
+
+        function createBouquetData() {
+            const rand = seededRand(150127);
+            const branches = [];
+
+            const mainStems = [
+                { angle: -1.56, len: 148, phase: 0.1 },
+                { angle: -1.86, len: 136, phase: 1.3 },
+                { angle: -1.26, len: 142, phase: 2.2 },
+                { angle: -2.14, len: 118, phase: 3.1 },
+                { angle: -0.98, len: 122, phase: 0.8 },
+                { angle: -2.36, len: 96,  phase: 2.7 },
+                { angle: -0.76, len: 98,  phase: 1.9 }
+            ];
+
+            function growTwig(startX, startY, angle, len, depth, phase, rootFactor) {
+                const segs = depth === 0 ? 4 : 2;
+                const points = [{ x: startX, y: startY }];
+                let cx = startX;
+                let cy = startY;
+                let curAngle = angle;
+
+                for (let i = 1; i <= segs; i++) {
+                    curAngle += (rand() - 0.5) * 0.18;
+                    const step = (len / segs) * (0.85 + rand() * 0.3);
+                    cx += Math.cos(curAngle) * step;
+                    cy += Math.sin(curAngle) * step;
+                    points.push({ x: cx, y: cy });
+
+                    if (depth <= 1 && i === 1 && rand() < 0.7) {
+                        branches.push({
+                            type: 'leaf',
+                            x: cx,
+                            y: cy,
+                            angle: curAngle + (rand() < 0.5 ? -0.6 : 0.6),
+                            len: 6 + rand() * 4,
+                            phase: phase,
+                            swayWeight: rootFactor * (i / segs)
+                        });
+                    }
+
+                    if (depth < 2 && i >= (depth === 0 ? 2 : 1)) {
+                        const side = (i % 2 === 0 ? 1 : -1) * (0.34 + rand() * 0.32);
+                        growTwig(
+                            cx,
+                            cy,
+                            curAngle + side,
+                            len * (0.46 + rand() * 0.16),
+                            depth + 1,
+                            phase + rand() * 1.4,
+                            rootFactor + 0.32
+                        );
+                    }
+                }
+
+                const florets = [];
+                if (depth >= 1) {
+                    const tip = points[points.length - 1];
+                    const count = depth === 2 ? (rand() < 0.6 ? 2 : 1) : 1;
+                    for (let k = 0; k < count; k++) {
+                        const pAng = curAngle + (rand() - 0.5) * 0.85;
+                        const pLen = 7 + rand() * 10;
+                        const spriteIdx = rand() < 0.16 ? 5 : Math.floor(rand() * 5);
+                        florets.push({
+                            pedicelX: tip.x + Math.cos(pAng) * pLen,
+                            pedicelY: tip.y + Math.sin(pAng) * pLen,
+                            spriteIdx: spriteIdx,
+                            scale: 0.76 + rand() * 0.34,
+                            rot: (rand() - 0.5) * 0.7
+                        });
+                    }
+                }
+
+                branches.push({
+                    type: 'stem',
+                    depth: depth,
+                    points: points,
+                    width: depth === 0 ? 1.75 : (depth === 1 ? 1.05 : 0.65),
+                    phase: phase,
+                    swayWeight: rootFactor,
+                    florets: florets
+                });
+            }
+
+            mainStems.forEach((ms, idx) => {
+                const baseSpread = (idx - 3) * 1.7;
+                branches.push({
+                    type: 'tail',
+                    x1: BUNDLE_X + baseSpread * 0.5,
+                    y1: BUNDLE_Y - 4,
+                    x2: BUNDLE_X - baseSpread * 1.15,
+                    y2: BUNDLE_Y + 20 + rand() * 6
+                });
+
+                growTwig(
+                    BUNDLE_X + baseSpread * 0.6,
+                    BUNDLE_Y - 4,
+                    ms.angle,
+                    ms.len,
+                    0,
+                    ms.phase,
+                    0.45
+                );
+            });
+
+            return branches;
+        }
+
+        const bouquetData = createBouquetData();
+
+        function resizeFlowerCanvases() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+            for (const c of flowerCanvases) {
+                const rect = c.getBoundingClientRect();
+                if (rect.width === 0 || rect.height === 0) continue;
+                c.width = Math.round(rect.width * dpr);
+                c.height = Math.round(rect.height * dpr);
+            }
+        }
+        window.addEventListener('resize', resizeFlowerCanvases);
+
+        function renderBouquet(canvas, t) {
+            const rect = canvas.getBoundingClientRect();
+            if (rect.width === 0 || rect.height === 0) return;
+
+            const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+            const targetW = Math.round(rect.width * dpr);
+            const targetH = Math.round(rect.height * dpr);
+            if (canvas.width !== targetW || canvas.height !== targetH) {
+                canvas.width = targetW;
+                canvas.height = targetH;
+            }
+
+            const ctx = canvas.getContext('2d');
+            ctx.save();
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            const sx = canvas.width / BOUQUET_W;
+            const sy = canvas.height / BOUQUET_H;
+            ctx.scale(sx, sy);
+
+            const breezeGust = 0.72 + 0.28 * Math.sin(t * 0.45) + 0.16 * Math.sin(t * 1.12);
+
+            function swayPoint(px, py, phase, weight) {
+                const dist = Math.max(0, BUNDLE_Y - py);
+                const flex = Math.pow(dist / 150, 1.45);
+                const dx = Math.sin(t * 1.35 + phase) * 3.8 * flex * breezeGust * (0.65 + weight * 0.35)
+                         + Math.cos(t * 2.25 + phase * 1.3) * 1.1 * flex;
+                const dy = Math.abs(dx) * 0.08;
+                return { x: px + dx, y: py + dy };
+            }
+
+            // Cast shadows onto dark charcoal cardstock
+            ctx.save();
+            ctx.translate(7, 9);
+            ctx.strokeStyle = 'rgba(8, 10, 12, 0.36)';
+            ctx.fillStyle = 'rgba(8, 10, 12, 0.34)';
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+
+            for (const b of bouquetData) {
+                if (b.type === 'tail') {
+                    ctx.lineWidth = 1.8;
+                    ctx.beginPath();
+                    ctx.moveTo(b.x1, b.y1);
+                    ctx.lineTo(b.x2, b.y2);
+                    ctx.stroke();
+                } else if (b.type === 'stem') {
+                    ctx.lineWidth = b.width;
+                    ctx.beginPath();
+                    b.points.forEach((pt, idx) => {
+                        const sp = swayPoint(pt.x, pt.y, b.phase, b.swayWeight);
+                        if (idx === 0) ctx.moveTo(sp.x, sp.y);
+                        else ctx.lineTo(sp.x, sp.y);
+                    });
+                    ctx.stroke();
+
+                    const tip = swayPoint(
+                        b.points[b.points.length - 1].x,
+                        b.points[b.points.length - 1].y,
+                        b.phase,
+                        b.swayWeight
+                    );
+                    for (const fl of b.florets) {
+                        const fp = swayPoint(fl.pedicelX, fl.pedicelY, b.phase + 0.4, b.swayWeight + 0.2);
+                        ctx.beginPath();
+                        ctx.arc(fp.x, fp.y, 4.4 * fl.scale, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.lineWidth = 0.6;
+                        ctx.beginPath();
+                        ctx.moveTo(tip.x, tip.y);
+                        ctx.lineTo(fp.x, fp.y);
+                        ctx.stroke();
+                    }
+                }
+            }
+            ctx.restore();
+
+            // Stems, pedicels, and leaf bracts
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+
+            for (const b of bouquetData) {
+                if (b.type === 'tail') {
+                    ctx.strokeStyle = '#6f7e50';
+                    ctx.lineWidth = 1.75;
+                    ctx.beginPath();
+                    ctx.moveTo(b.x1, b.y1);
+                    ctx.lineTo(b.x2, b.y2);
+                    ctx.stroke();
+                } else if (b.type === 'leaf') {
+                    const lp = swayPoint(b.x, b.y, b.phase, b.swayWeight);
+                    ctx.save();
+                    ctx.translate(lp.x, lp.y);
+                    ctx.rotate(b.angle);
+                    ctx.fillStyle = '#738353';
+                    ctx.beginPath();
+                    ctx.moveTo(0, 0);
+                    ctx.quadraticCurveTo(b.len * 0.5, -1.6, b.len, 0);
+                    ctx.quadraticCurveTo(b.len * 0.5, 1.4, 0, 0);
+                    ctx.fill();
+                    ctx.restore();
+                } else if (b.type === 'stem') {
+                    const spts = b.points.map(pt => swayPoint(pt.x, pt.y, b.phase, b.swayWeight));
+
+                    ctx.strokeStyle = b.depth === 0 ? '#6e7e4f' : '#80915f';
+                    ctx.lineWidth = b.width;
+                    ctx.beginPath();
+                    spts.forEach((p, idx) => idx === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
+                    ctx.stroke();
+
+                    if (b.depth <= 1) {
+                        ctx.strokeStyle = 'rgba(182, 198, 140, 0.42)';
+                        ctx.lineWidth = b.width * 0.42;
+                        ctx.beginPath();
+                        spts.forEach((p, idx) => idx === 0 ? ctx.moveTo(p.x - 0.35, p.y - 0.25) : ctx.lineTo(p.x - 0.35, p.y - 0.25));
+                        ctx.stroke();
+                    }
+
+                    const tip = spts[spts.length - 1];
+                    ctx.strokeStyle = '#8b9c69';
+                    ctx.lineWidth = 0.62;
+                    for (const fl of b.florets) {
+                        const fp = swayPoint(fl.pedicelX, fl.pedicelY, b.phase + 0.4, b.swayWeight + 0.2);
+                        fl._x = fp.x;
+                        fl._y = fp.y;
+                        ctx.beginPath();
+                        ctx.moveTo(tip.x, tip.y);
+                        ctx.quadraticCurveTo((tip.x + fp.x) * 0.5, (tip.y + fp.y) * 0.5 - 1.5, fp.x, fp.y);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            // Detailed botanical florets & buds
+            for (const b of bouquetData) {
+                if (b.type !== 'stem') continue;
+                for (const fl of b.florets) {
+                    const sprite = floretSprites[fl.spriteIdx];
+                    const drawSize = SPRITE_SIZE * 0.52 * fl.scale;
+                    ctx.save();
+                    ctx.translate(fl._x, fl._y);
+                    ctx.rotate(fl.rot + Math.sin(t * 1.8 + b.phase) * 0.06);
+                    ctx.drawImage(sprite, -drawSize / 2, -drawSize / 2, drawSize, drawSize);
+                    ctx.restore();
+                }
+            }
+
+            ctx.restore();
+        }
+
+        /* =========================================================
+         * 4. OREO — LIFELIKE ARTICULATED TUXEDO CAT ENGINE
+         * ========================================================= */
+        const oreoStage = document.getElementById('oreo-stage');
+        const oreoCanvas = document.getElementById('oreo-canvas');
+        const oreoBubble = document.getElementById('oreo-bubble');
+        const oreoCtx = oreoCanvas.getContext('2d');
+
+        const OREO_CW = 150;
+        const OREO_CH = 112;
+
+        function setupOreoCanvas() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+            oreoCanvas.width = OREO_CW * dpr;
+            oreoCanvas.height = OREO_CH * dpr;
+        }
+        setupOreoCanvas();
+        window.addEventListener('resize', setupOreoCanvas);
+
+        const oreoMessages = [
+            'وحشتني يا حمودي ❤️',
+            'عامل ايه يا حمودي؟ 🥰',
+            'كل سنة وانت طيب يا حمودي!',
+            'مياو.. متنساش تدوس عليا!'
+        ];
+        let msgIndex = 0;
+        let bubbleTimer = null;
+
+        const oreo = {
+            x: 24,
+            targetX: 24,
+            facing: 1,
+            state: 'SIT',
+            stateTimer: 0,
+            stateDuration: 4.5,
+            walkPhase: 0,
+            blinkTimer: 2.2,
+            blinkAmount: 0,
+            slowBlinkUntil: 0,
+            happyTimer: 0,
+            lookAngle: 0,
+            targetLookAngle: 0,
+            earTwitchL: 0,
+            earTwitchR: 0,
+            groomPhase: 0,
+            pawPrintCooldown: 0,
+            wStand: 0,
+            wSit: 1,
+            wStretch: 0,
+            wSleep: 0
+        };
+
+        function positionBubbleSafely() {
+            const vw = window.innerWidth;
+            const bubbleRect = oreoBubble.getBoundingClientRect();
+            const bw = bubbleRect.width || 160;
+            const stageCenter = oreo.x + OREO_CW / 2;
+            const halfB = bw / 2;
+            let shiftX = 0;
+
+            if (stageCenter - halfB < 12) {
+                shiftX = 12 - (stageCenter - halfB);
+            } else if (stageCenter + halfB > vw - 12) {
+                shiftX = (vw - 12) - (stageCenter + halfB);
+            }
+            oreoBubble.style.marginLeft = `${Math.round(shiftX * 2)}px`;
+        }
+
+        function showOreoMessage(customText) {
+            oreoBubble.textContent = customText || oreoMessages[msgIndex % oreoMessages.length];
+            msgIndex++;
+            oreoBubble.classList.add('visible');
+            requestAnimationFrame(positionBubbleSafely);
+
+            clearTimeout(bubbleTimer);
+            bubbleTimer = setTimeout(() => {
+                oreoBubble.classList.remove('visible');
+            }, 4300);
+        }
+
+        function spawnPawPrint() {
+            const rect = oreoStage.getBoundingClientRect();
+            const paw = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            paw.setAttribute('viewBox', '0 0 24 24');
+            paw.setAttribute('class', 'paw-print');
+            paw.style.left = `${rect.left + rect.width * 0.5 - 7}px`;
+            paw.style.top = `${rect.bottom - 14}px`;
+            paw.innerHTML = '<g fill="#3a2d1d"><ellipse cx="12" cy="15" rx="4.5" ry="3.8"/><circle cx="7" cy="9" r="1.8"/><circle cx="10.5" cy="7" r="1.8"/><circle cx="14.5" cy="7" r="1.8"/><circle cx="18" cy="9" r="1.8"/></g>';
+            document.body.appendChild(paw);
+            setTimeout(() => paw.remove(), 3400);
+        }
+
+        function pickNextOreoState() {
+            const vw = window.innerWidth;
+            const r = Math.random();
+
+            if (oreo.state === 'SLEEP') {
+                oreo.state = r < 0.55 ? 'STRETCH' : 'SIT';
+                oreo.stateDuration = oreo.state === 'STRETCH' ? 2.6 : (3.5 + Math.random() * 3);
+            } else if (oreo.state === 'STRETCH') {
+                oreo.state = r < 0.6 ? 'WALK' : 'SIT';
+                if (oreo.state === 'WALK') startWalk(vw);
+                else oreo.stateDuration = 3 + Math.random() * 3;
+            } else if (oreo.state === 'WALK') {
+                if (r < 0.55) {
+                    oreo.state = 'SIT';
+                    oreo.stateDuration = 4 + Math.random() * 4.5;
+                } else if (r < 0.8) {
+                    oreo.state = 'GROOM';
+                    oreo.stateDuration = 4.2 + Math.random() * 2;
+                    oreo.groomPhase = 0;
+                } else {
+                    oreo.state = 'SLEEP';
+                    oreo.stateDuration = 7.5 + Math.random() * 5;
+                }
+            } else if (oreo.state === 'GROOM') {
+                oreo.state = r < 0.45 ? 'SLEEP' : (r < 0.8 ? 'SIT' : 'WALK');
+                if (oreo.state === 'WALK') startWalk(vw);
+                else oreo.stateDuration = oreo.state === 'SLEEP' ? (7 + Math.random() * 5) : (3 + Math.random() * 3);
+            } else {
+                if (r < 0.42) {
+                    oreo.state = 'WALK';
+                    startWalk(vw);
+                } else if (r < 0.66) {
+                    oreo.state = 'GROOM';
+                    oreo.stateDuration = 4.2 + Math.random() * 2.2;
+                    oreo.groomPhase = 0;
+                } else if (r < 0.82) {
+                    oreo.state = 'STRETCH';
+                    oreo.stateDuration = 2.6;
+                } else {
+                    oreo.state = 'SLEEP';
+                    oreo.stateDuration = 7.5 + Math.random() * 5.5;
+                }
+            }
+            oreo.stateTimer = 0;
+        }
+
+        function startWalk(vw) {
+            const minX = 10;
+            const maxX = Math.max(24, vw - OREO_CW - 12);
+            let nextX = minX + Math.random() * (maxX - minX);
+            if (Math.abs(nextX - oreo.x) < 60 && maxX - minX > 90) {
+                nextX = oreo.x > (minX + maxX) / 2 ? minX + 14 : maxX - 14;
+            }
+            oreo.targetX = nextX;
+            oreo.facing = nextX >= oreo.x ? 1 : -1;
+            oreo.stateDuration = 12;
+            oreo.pawPrintCooldown = 0.5;
+        }
+
+        function reactOreoHappy() {
+            oreo.happyTimer = 1.6;
+            oreo.slowBlinkUntil = performance.now() + 950;
+            oreo.earTwitchL = 1;
+            oreo.earTwitchR = 0.8;
+            if (oreo.state === 'SLEEP') {
+                oreo.state = 'SIT';
+                oreo.stateTimer = 0;
+                oreo.stateDuration = 5.0;
+            }
+        }
+
+        oreoStage.addEventListener('click', () => {
+            showOreoMessage();
+            reactOreoHappy();
+        });
+
+        function lerp(a, b, k) {
+            return a + (b - a) * k;
+        }
+
+        function drawLimb(ctx, x1, y1, x2, y2, topW, botW, coatColor, pawWhite) {
+            const dx = x2 - x1;
+            const dy = y2 - y1;
+            const len = Math.hypot(dx, dy) || 1;
+            const nx = -dy / len;
+            const ny = dx / len;
+
+            const mx = (x1 + x2) * 0.5 - nx * 1.6;
+            const my = (y1 + y2) * 0.5 - ny * 1.6;
+
+            ctx.fillStyle = coatColor;
+            ctx.beginPath();
+            ctx.moveTo(x1 + nx * topW, y1 + ny * topW);
+            ctx.quadraticCurveTo(mx + nx * ((topW + botW) * 0.5), my + ny * ((topW + botW) * 0.5), x2 + nx * botW, y2 + ny * botW);
+            ctx.lineTo(x2 - nx * botW, y2 - ny * botW);
+            ctx.quadraticCurveTo(mx - nx * ((topW + botW) * 0.5), my - ny * ((topW + botW) * 0.5), x1 - nx * topW, y1 - ny * topW);
+            ctx.closePath();
+            ctx.fill();
+
+            if (pawWhite) {
+                const sx = lerp(x1, x2, 0.72);
+                const sy = lerp(y1, y2, 0.72);
+                ctx.fillStyle = '#f3efe6';
+                ctx.beginPath();
+                ctx.moveTo(sx + nx * (botW + 0.6), sy + ny * (botW + 0.6));
+                ctx.lineTo(x2 + nx * botW, y2 + ny * botW);
+                ctx.lineTo(x2 - nx * botW, y2 - ny * botW);
+                ctx.lineTo(sx - nx * (botW + 0.6), sy - ny * (botW + 0.6));
+                ctx.closePath();
+                ctx.fill();
+
+                ctx.beginPath();
+                ctx.ellipse(x2 + 2.2, y2 + 0.4, botW + 1.9, botW * 0.95, 0, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        function updateAndDrawOreo(dt, t) {
+            oreo.stateTimer += dt;
+            if (oreo.happyTimer > 0) oreo.happyTimer = Math.max(0, oreo.happyTimer - dt);
+
+            oreo.blinkTimer -= dt;
+            if (oreo.blinkTimer <= 0) {
+                oreo.blinkTimer = 2.6 + Math.random() * 3.8;
+            }
+            const isManualSlowBlink = performance.now() < oreo.slowBlinkUntil;
+            let targetBlink = 0;
+            if (oreo.state === 'SLEEP') {
+                targetBlink = 1;
+            } else if (isManualSlowBlink) {
+                targetBlink = 0.92;
+            } else if (oreo.blinkTimer < 0.16) {
+                targetBlink = Math.sin((oreo.blinkTimer / 0.16) * Math.PI);
+            }
+            oreo.blinkAmount = lerp(oreo.blinkAmount, targetBlink, Math.min(1, dt * 18));
+
+            if (Math.random() < dt * 0.55) oreo.earTwitchL = 0.75 + Math.random() * 0.35;
+            if (Math.random() < dt * 0.45) oreo.earTwitchR = 0.75 + Math.random() * 0.35;
+            oreo.earTwitchL = Math.max(0, oreo.earTwitchL - dt * 3.2);
+            oreo.earTwitchR = Math.max(0, oreo.earTwitchR - dt * 3.2);
+
+            if (oreo.state === 'SIT' && Math.random() < dt * 0.65) {
+                oreo.targetLookAngle = (Math.random() - 0.5) * 0.32;
+            } else if (oreo.state !== 'SIT') {
+                oreo.targetLookAngle = 0;
+            }
+            oreo.lookAngle = lerp(oreo.lookAngle, oreo.targetLookAngle, Math.min(1, dt * 3.2));
+
+            if (oreo.state === 'WALK') {
+                const speed = 44;
+                const dist = oreo.targetX - oreo.x;
+                if (Math.abs(dist) <= speed * dt + 1.5) {
+                    oreo.x = oreo.targetX;
+                    pickNextOreoState();
+                } else {
+                    oreo.x += Math.sign(dist) * speed * dt;
+                    oreo.walkPhase += dt * 7.2;
+                    oreo.pawPrintCooldown -= dt;
+                    if (oreo.pawPrintCooldown <= 0) {
+                        spawnPawPrint();
+                        oreo.pawPrintCooldown = 0.85;
+                    }
+                }
+                oreoStage.style.left = `${Math.round(oreo.x)}px`;
+                if (oreoBubble.classList.contains('visible')) {
+                    positionBubbleSafely();
+                }
+            } else {
+                if (oreo.state === 'GROOM') oreo.groomPhase += dt;
+                if (oreo.stateTimer >= oreo.stateDuration) {
+                    pickNextOreoState();
+                }
+            }
+
+            const k = Math.min(1, dt * 5.2);
+            oreo.wStand   = lerp(oreo.wStand,   oreo.state === 'WALK' ? 1 : 0, k);
+            oreo.wSit     = lerp(oreo.wSit,     (oreo.state === 'SIT' || oreo.state === 'GROOM') ? 1 : 0, k);
+            oreo.wStretch = lerp(oreo.wStretch, oreo.state === 'STRETCH' ? 1 : 0, k);
+            oreo.wSleep   = lerp(oreo.wSleep,   oreo.state === 'SLEEP' ? 1 : 0, k);
+
+            const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+            const ctx = oreoCtx;
+            ctx.save();
+            ctx.clearRect(0, 0, oreoCanvas.width, oreoCanvas.height);
+            ctx.scale(dpr, dpr);
+
+            ctx.translate(OREO_CW / 2, 0);
+            ctx.scale(oreo.facing, 1);
+            ctx.translate(-OREO_CW / 2, 0);
+
+            const groundY = 98;
+            const breath = Math.sin(t * (oreo.state === 'SLEEP' ? 1.5 : 2.3)) * 0.9;
+            const walkBob = oreo.wStand * Math.abs(Math.sin(oreo.walkPhase)) * -1.8;
+            const happyNuzzle = oreo.happyTimer > 0 ? Math.sin(oreo.happyTimer * 7) * 1.4 : 0;
+
+            const hipX = 52 * oreo.wStand + 56 * oreo.wSit + 48 * oreo.wStretch + 58 * oreo.wSleep;
+            const hipY = (70 + walkBob) * oreo.wStand + 83 * oreo.wSit + 69 * oreo.wStretch + (87 + breath * 0.5) * oreo.wSleep;
+
+            const shX = 87 * oreo.wStand + 77 * oreo.wSit + 89 * oreo.wStretch + 86 * oreo.wSleep;
+            const shY = (68 + walkBob * 0.7) * oreo.wStand + (62 + breath * 0.5) * oreo.wSit + 81 * oreo.wStretch + (87 + breath * 0.7) * oreo.wSleep;
+
+            const headX = shX + 10 * oreo.wStand + 3 * oreo.wSit + 12 * oreo.wStretch + 9 * oreo.wSleep;
+            const headY = shY - 14 * oreo.wStand - 16 * oreo.wSit - 7 * oreo.wStretch - 4 * oreo.wSleep + happyNuzzle;
+
+            const shadowW = 36 * oreo.wStand + 25 * oreo.wSit + 44 * oreo.wStretch + 42 * oreo.wSleep;
+            const shadowX = (hipX + shX) * 0.5 + 3;
+            ctx.fillStyle = 'rgba(24, 16, 8, 0.24)';
+            ctx.beginPath();
+            ctx.ellipse(shadowX, groundY + 1.5, shadowW, 5.5, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Tail
+            const tailSway = Math.sin(t * 2.1) * 7 + (oreo.happyTimer > 0 ? Math.sin(t * 8) * 5 : 0);
+            let tx1, ty1, tx2, ty2, tx3, ty3;
+            if (oreo.wSleep > 0.6) {
+                const tipTwitch = Math.sin(t * 1.4) * 2.2;
+                tx1 = hipX - 16; ty1 = hipY + 4;
+                tx2 = hipX - 24; ty2 = groundY + 1;
+                tx3 = hipX - 8;  ty3 = groundY + 2 + tipTwitch * 0.4;
+            } else if (oreo.wStretch > 0.5) {
+                tx1 = hipX - 14; ty1 = hipY - 10;
+                tx2 = hipX - 26; ty2 = hipY - 30;
+                tx3 = hipX - 16; ty3 = hipY - 38 + tailSway * 0.3;
+            } else if (oreo.wSit > 0.5) {
+                tx1 = hipX - 14; ty1 = groundY - 4;
+                tx2 = hipX - 28; ty2 = groundY + 1;
+                tx3 = hipX - 38 + tailSway * 0.45; ty3 = groundY - 3 + Math.cos(t * 1.8) * 2.5;
+            } else {
+                tx1 = hipX - 16; ty1 = hipY - 4;
+                tx2 = hipX - 28; ty2 = hipY - 18 + tailSway * 0.5;
+                tx3 = hipX - 34; ty3 = hipY - 30 + tailSway;
+            }
+            ctx.strokeStyle = '#181a1e';
+            ctx.lineWidth = 5.2;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(hipX - 7, hipY + 1);
+            ctx.bezierCurveTo(tx1, ty1, tx2, ty2, tx3, ty3);
+            ctx.stroke();
+
+            // Far Legs
+            const strideB1 = oreo.wStand * Math.sin(oreo.walkPhase + Math.PI);
+            const strideF2 = oreo.wStand * Math.sin(oreo.walkPhase + Math.PI * 0.5);
+            if (oreo.wSleep < 0.75) {
+                const bhx = hipX + 2 + strideB1 * 7;
+                const bhy = groundY - Math.max(0, -strideB1 * 3.5);
+                drawLimb(ctx, hipX + 2, hipY + 4, bhx, bhy, 5.2, 3.2, '#111316', true);
+
+                const ffx = shX + 3 + strideF2 * 7 + 16 * oreo.wStretch;
+                const ffy = groundY - Math.max(0, -strideF2 * 3.5);
+                drawLimb(ctx, shX + 2, shY + 3, ffx, ffy, 4.4, 2.9, '#111316', true);
+            }
+
+            // Torso
+            ctx.save();
+            const bodyGrad = ctx.createLinearGradient(hipX, hipY - 16, shX, groundY);
+            bodyGrad.addColorStop(0, '#2c3037');
+            bodyGrad.addColorStop(0.45, '#181a1e');
+            bodyGrad.addColorStop(1, '#121417');
+            ctx.fillStyle = bodyGrad;
+
+            if (oreo.wSleep > 0.65) {
+                ctx.beginPath();
+                ctx.ellipse((hipX + shX) * 0.5, groundY - 8 + breath * 0.4, 25, 13 + breath * 0.4, 0.04, 0, Math.PI * 2);
+                ctx.fill();
+            } else {
+                const spineDip = 2 * oreo.wStand + 8 * oreo.wStretch - 4 * oreo.wSit;
+                const midX = (hipX + shX) * 0.5;
+                const midY = (hipY + shY) * 0.5 + spineDip * 0.4;
+                const bellyY = Math.max(hipY, shY) + 12 * oreo.wStand + 10 * oreo.wSit + 9 * oreo.wStretch;
+
+                ctx.beginPath();
+                ctx.moveTo(hipX - 11, hipY + 4);
+                ctx.quadraticCurveTo(hipX - 8, hipY - 12, midX, midY - 11);
+                ctx.quadraticCurveTo(shX + 4, shY - 12, shX + 10, shY - 2);
+                ctx.quadraticCurveTo(shX + 11, shY + 12, shX + 1, bellyY - 1);
+                ctx.quadraticCurveTo(midX, bellyY + 2, hipX - 4, bellyY - 2);
+                ctx.closePath();
+                ctx.fill();
+            }
+
+            if (oreo.wSleep < 0.75) {
+                ctx.fillStyle = '#f3efe6';
+                ctx.beginPath();
+                ctx.ellipse(shX + 5, shY + 4 + 3 * oreo.wSit, 6.2, 8.5, 0.22, 0, Math.PI * 2);
+                ctx.fill();
+            } else {
+                ctx.fillStyle = '#f3efe6';
+                ctx.beginPath();
+                ctx.ellipse(shX + 8, groundY - 1.5, 5.2, 2.8, 0, 0, Math.PI * 2);
+                ctx.fill();
+            }
+            ctx.restore();
+
+            // Near Legs & Grooming
+            const strideB2 = oreo.wStand * Math.sin(oreo.walkPhase);
+            const strideF1 = oreo.wStand * Math.sin(oreo.walkPhase + Math.PI * 1.5);
+
+            if (oreo.wSleep < 0.75) {
+                if (oreo.wSit > 0.5) {
+                    ctx.fillStyle = '#1b1e23';
+                    ctx.beginPath();
+                    ctx.ellipse(hipX - 2, groundY - 8, 9.5, 10.5, -0.3, 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.fillStyle = '#f3efe6';
+                    ctx.beginPath();
+                    ctx.ellipse(hipX + 4, groundY - 0.5, 5.8, 3.2, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    const nhx = hipX - 3 + strideB2 * 7.5;
+                    const nhy = groundY - Math.max(0, -strideB2 * 4);
+                    drawLimb(ctx, hipX - 3, hipY + 4, nhx, nhy, 5.8, 3.4, '#1b1e23', true);
+                }
+
+                if (oreo.state === 'GROOM') {
+                    const gLick = Math.sin(oreo.groomPhase * 6.5);
+                    const isFaceRub = (oreo.groomPhase % 4.4) > 2.2;
+                    const pawTargetX = isFaceRub ? headX + 4 + gLick * 2.5 : headX + 7;
+                    const pawTargetY = isFaceRub ? headY - 1 + Math.cos(oreo.groomPhase * 6.5) * 3 : headY + 10 + gLick * 2;
+                    drawLimb(ctx, shX - 1, shY + 3, pawTargetX, pawTargetY, 4.5, 3.1, '#1b1e23', true);
+                } else {
+                    const nfx = shX - 2 + strideF1 * 7.5 + 18 * oreo.wStretch;
+                    const nfy = groundY - Math.max(0, -strideF1 * 4);
+                    drawLimb(ctx, shX - 1, shY + 3, nfx, nfy, 4.6, 3.0, '#1b1e23', true);
+                }
+            }
+
+            // Head, Ears, Eyes & Whiskers
+            ctx.save();
+            const groomHeadNod = oreo.state === 'GROOM' ? Math.sin(oreo.groomPhase * 6.5) * 0.08 + 0.14 : 0;
+            ctx.translate(headX, headY);
+            ctx.rotate(oreo.lookAngle * 0.55 + groomHeadNod);
+
+            ctx.save();
+            ctx.translate(4, -10);
+            ctx.rotate(0.18 + oreo.earTwitchR * 0.25);
+            ctx.fillStyle = '#15171a';
+            ctx.beginPath();
+            ctx.moveTo(-4.5, 2);
+            ctx.lineTo(1, -11);
+            ctx.lineTo(5.5, 3);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#cfa0a6';
+            ctx.beginPath();
+            ctx.moveTo(-2, 1);
+            ctx.lineTo(1, -7.5);
+            ctx.lineTo(3.5, 1.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+
+            ctx.save();
+            ctx.translate(-5.5, -9.5);
+            ctx.rotate(-0.22 - oreo.earTwitchL * 0.28);
+            ctx.fillStyle = '#1b1e23';
+            ctx.beginPath();
+            ctx.moveTo(-5, 3);
+            ctx.lineTo(-1, -11.5);
+            ctx.lineTo(5, 2);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#e0aeb4';
+            ctx.beginPath();
+            ctx.moveTo(-2.5, 1.5);
+            ctx.lineTo(-0.5, -7.8);
+            ctx.lineTo(3, 1.5);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+
+            const headGrad = ctx.createRadialGradient(-2, -4, 2, 0, 0, 14);
+            headGrad.addColorStop(0, '#2a2e35');
+            headGrad.addColorStop(0.65, '#181a1e');
+            headGrad.addColorStop(1, '#121417');
+            ctx.fillStyle = headGrad;
+            ctx.beginPath();
+            ctx.ellipse(0, 0, 12.2, 10.6, 0.08, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = '#f3efe6';
+            ctx.beginPath();
+            ctx.moveTo(4.5, -3.5);
+            ctx.quadraticCurveTo(1.5, 2, -0.5, 6.5);
+            ctx.quadraticCurveTo(5.5, 11.2, 11.5, 7.2);
+            ctx.quadraticCurveTo(13.2, 3.2, 9.2, -0.5);
+            ctx.quadraticCurveTo(6.5, -3.5, 4.5, -3.5);
+            ctx.closePath();
+            ctx.fill();
+
+            function drawCatEye(ex, ey, scaleX) {
+                ctx.save();
+                ctx.translate(ex, ey);
+                if (oreo.blinkAmount > 0.85) {
+                    ctx.strokeStyle = '#3c3734';
+                    ctx.lineWidth = 1.1;
+                    ctx.beginPath();
+                    ctx.moveTo(-2.4 * scaleX, 0.3);
+                    ctx.quadraticCurveTo(0, 1.5, 2.4 * scaleX, 0.3);
+                    ctx.stroke();
+                } else {
+                    const openH = 1 - oreo.blinkAmount * 0.9;
+                    ctx.scale(scaleX, openH);
+
+                    ctx.fillStyle = '#c8d468';
+                    ctx.beginPath();
+                    ctx.ellipse(0, 0, 2.5, 2.6, 0.15, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    const pupilW = oreo.happyTimer > 0 ? 1.35 : 0.88;
+                    ctx.fillStyle = '#0e1012';
+                    ctx.beginPath();
+                    ctx.ellipse(0.35, 0, pupilW, 2.05, 0, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+                    ctx.beginPath();
+                    ctx.arc(-0.55, -0.85, 0.68, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.restore();
+            }
+
+            const lookShift = oreo.lookAngle * 3.5;
+            drawCatEye(1.5 + lookShift, -1.6, 0.95);
+            drawCatEye(8.4 + lookShift * 0.8, -1.6, 0.84);
+
+            ctx.fillStyle = '#df8d97';
+            ctx.beginPath();
+            ctx.moveTo(6.1, 2.6);
+            ctx.lineTo(8.5, 2.6);
+            ctx.lineTo(7.3, 4.3);
+            ctx.closePath();
+            ctx.fill();
+
+            ctx.strokeStyle = '#332d2b';
+            ctx.lineWidth = 0.85;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(7.3, 4.3);
+            ctx.quadraticCurveTo(6.2, 5.7, 4.9, 5.1);
+            ctx.moveTo(7.3, 4.3);
+            ctx.quadraticCurveTo(8.4, 5.7, 9.5, 5.0);
+            ctx.stroke();
+
+            ctx.strokeStyle = 'rgba(244, 240, 232, 0.8)';
+            ctx.lineWidth = 0.65;
+            ctx.beginPath();
+            ctx.moveTo(2.4, 3.0); ctx.quadraticCurveTo(-4, 2.2, -9.5, 1.0);
+            ctx.moveTo(2.2, 4.4); ctx.quadraticCurveTo(-4.5, 4.6, -10, 4.8);
+            ctx.moveTo(9.8, 3.0); ctx.quadraticCurveTo(15, 2.4, 19.5, 1.4);
+            ctx.moveTo(9.8, 4.2); ctx.quadraticCurveTo(15, 4.6, 19.5, 5.0);
+            ctx.stroke();
+
+            ctx.restore();
+            ctx.restore();
+        }
+
+        /* =========================================================
+         * 5. UNIFIED SMOOTH ANIMATION LOOP
+         * ========================================================= */
+        let lastTime = performance.now();
+
+        function mainLoop(now) {
+            const dt = Math.min(0.05, (now - lastTime) / 1000);
+            lastTime = now;
+            const t = now / 1000;
+
+            updateBreezeMotes(dt);
+
+            if (!countdownView.classList.contains('hidden')) {
+                renderBouquet(flowerCanvases[0], t);
+            }
+            if (!letterView.classList.contains('hidden')) {
+                renderBouquet(flowerCanvases[1], t);
+            }
+
+            updateAndDrawOreo(dt, t);
+
+            requestAnimationFrame(mainLoop);
+        }
+
+        window.onload = function () {
+            updateCountdown();
+            if (!hasUnlocked) {
+                countdownInterval = setInterval(updateCountdown, 1000);
+            }
+            resizeFlowerCanvases();
+            requestAnimationFrame(mainLoop);
+
+            setTimeout(() => {
+                if (!hasUnlocked) showOreoMessage(oreoMessages[0]);
+            }, 1400);
+
+            setTimeout(() => {
+                if (oreo.state === 'SIT') {
+                    oreo.state = 'WALK';
+                    startWalk(window.innerWidth);
+                }
+            }, 3400);
+
+            setInterval(() => {
+                if (!oreoBubble.classList.contains('visible') && Math.random() < 0.72) {
+                    showOreoMessage();
+                }
+            }, 12000);
+        };
+    </script>
+</body>
+</html>
